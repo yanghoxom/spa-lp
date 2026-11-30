@@ -4,6 +4,7 @@ Source of truth: GitHub `yanghoxom/spa-lp` on `main`; generated pages and sitema
 
 ## 1. Intake and no-duplicate gate
 - Each daily run may create at most **one** new article, with the local date in `Asia/Ho_Chi_Minh`. Do not publish make-up articles automatically.
+- An explicit owner request for a batch overrides that default only for the requested date and exact new-article set. Run each candidate's preflight with `--publication-batch 'YYYY-MM-DD:slug-a,slug-b,slug-c'`, and put the identical value in one `Publication-Batch:` commit trailer. CI requires the trailer to match all newly added articles in the checked diff; the local gate also requires the complete same-date inventory to match. Do not invent a batch authorization for an automatic run, backdate articles, or skip any other gate. Existing-article updates may accompany the batch and keep their original dates.
 - Read the **complete** `content/articles/` listing and front matter on latest GitHub `main` before choosing a topic. Check exact slug/title and semantically overlapping intents. If a candidate already exists in `main`, report `ALREADY_PUBLISHED` without republishing.
 - A sitemap HTTP failure is **not** proof that the site is down or that content is missing. Do not choose a duplicate topic because a sitemap fetch failed.
 - Site sitemap and RSS are generated at build time. Run `npm run generate` and validate `public/sitemap.xml` locally. Treat GitHub Markdown as the primary pre-publication inventory.

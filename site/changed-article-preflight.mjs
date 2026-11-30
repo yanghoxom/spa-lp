@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkPublication } from './publishing-preflight.mjs';
+import { checkPublication, parsePublicationBatch } from './publishing-preflight.mjs';
 
 export function changedArticleEntries({ root = process.cwd(), base, head = 'HEAD' }) {
   if (!/^[a-f0-9]{40,64}$/.test(base || '') || /^0+$/.test(base)) {
@@ -23,8 +23,20 @@ export function changedArticlePaths(options) { return changedArticleEntries(opti
 
 export function checkChangedArticles(options) {
   const articles = changedArticleEntries(options);
+  const trailers = execFileSync('git', [
+    'log', '--format=%(trailers:key=Publication-Batch,unfold=true)',
+    options.base + '..' + (options.head || 'HEAD')
+  ], { cwd: options.root, encoding: 'utf8' }).split('\n').map(line => line.trim()).filter(Boolean);
+  if (trailers.length > 1) throw new Error('Use exactly one Publication-Batch trailer in the checked commit range');
+  let publicationBatch;
+  if (trailers.length) {
+    publicationBatch = trailers[0].replace(/^Publication-Batch:\s*/i, '');
+    const batch = parsePublicationBatch(publicationBatch);
+    const addedSlugs = articles.filter(entry => entry.mode === 'publish').map(entry => path.basename(entry.article, '.md')).sort();
+    if (JSON.stringify(addedSlugs) !== JSON.stringify(batch.slugs)) throw new Error('Publication-Batch trailer must match exactly the newly added articles in this diff');
+  }
   const inventory = checkPublication({ root: options.root });
-  const candidates = articles.map(({ article, mode }) => ({ article, mode, ...checkPublication({ root: options.root, article, mode }) }));
+  const candidates = articles.map(({ article, mode }) => ({ article, mode, ...checkPublication({ root: options.root, article, mode, publicationBatch: mode === 'publish' ? publicationBatch : undefined }) }));
   return { ok: inventory.ok && candidates.every(result => result.ok), inventory, candidates };
 }
 

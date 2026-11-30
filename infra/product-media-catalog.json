@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-24T04:15:17.626235+00:00",
+  "updated_at": "2026-11-30T15:55:18.529956+00:00",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -50,7 +50,10 @@
         "/assets/articles/mun-cam-sau-tuoi-35-cover-v3-20261124-1440.webp",
         "/assets/articles/mun-cam-sau-tuoi-35-noi-dung-v3-20261124-480.webp",
         "/assets/articles/mun-cam-sau-tuoi-35-noi-dung-v3-20261124-960.webp",
-        "/assets/articles/routine-tuoi-35-noi-dung-v2-20261124-1440.webp"
+        "/assets/articles/routine-tuoi-35-noi-dung-v2-20261124-1440.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-480.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-960.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-1440.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-2.jpg"
@@ -60,6 +63,45 @@
       },
       "verified_at": "2026-11-10T01:24:16Z",
       "notes": "Ảnh gốc fanpage đã được tải lại từ CDN, đối chiếu SHA-256 và kiểm tra trực quan: bao bì ghi STC UV SUN AMPOULE, SPF 50+ PA++++, thương hiệu RIEN'A. Không suy đoán SKU. Hai bố cục AI ngày 2026-11-10 dùng file này làm portrait_reference, giữ nhận diện Phùng Hà và loại toàn bộ sản phẩm, chữ, logo khỏi ảnh cuối; chỉ lưu bản lớn đại diện trong approved_derivative_keys để tránh trùng bố cục. Hai bố cục AI ngày 2026-11-11 tiếp tục dùng ảnh gốc này làm portrait_reference; ảnh cuối về kem chống nắng có màu giữ nhận diện Phùng Hà nhưng loại toàn bộ sản phẩm, bao bì, chữ và logo. Cover dùng thẻ màu dưới hành lang nắng; ảnh thân bài dùng ô che nắng ngoài trời, khác các bố cục cũ. Hai bố cục AI ngày 2026-11-13 dùng ảnh gốc này làm portrait_reference cho bài dưỡng ẩm da tuổi 35 dễ nổi mụn; ảnh cuối giữ nhận diện Phùng Hà nhưng loại toàn bộ sản phẩm, bao bì, chữ và logo. Cover là cảnh buổi sáng kiểm tra độ dễ chịu của da; ảnh thân bài là góc nghiêng buổi tối sau làm sạch, khác các bố cục cũ. Hai bố cục AI ngày 2026-11-14 dùng ảnh gốc này làm portrait_reference cho bài benzoyl peroxide cho người mới; ảnh cuối giữ nhận diện Phùng Hà nhưng loại toàn bộ sản phẩm, bao bì, chữ, logo và bối cảnh nguồn. Cover là cảnh buổi tối quan sát da trước gương; ảnh thân bài là cảnh ban ngày chuẩn bị khăn và áo gối trắng để minh họa lưu ý bạc màu vải, khác các bố cục cũ. Hai bố cục AI ngày 2026-11-15 dùng ảnh gốc này làm portrait_reference cho bài kem chống nắng bị vón; ảnh cuối giữ nhận diện Phùng Hà nhưng loại toàn bộ sản phẩm, bao bì, chữ, logo và bối cảnh nguồn. Cover là cảnh phòng tắm buổi sáng vỗ nhẹ hai má; ảnh thân bài là cảnh nghiêng bên cửa sổ chờ lớp trước ổn định, khác các bố cục cũ. Hai bố cục AI ngày 2026-11-16 dùng ảnh gốc này làm portrait_reference cho bài mụn ở cằm sau tuổi 35; ảnh cuối giữ nhận diện Phùng Hà nhưng loại toàn bộ sản phẩm, bao bì, chữ, logo và bối cảnh nguồn. Cover là cảnh soi vùng cằm bằng gương cạnh cửa sổ; ảnh thân bài là cảnh ghi chép diễn tiến ở bàn ăn, khác các bố cục cũ. Hai bố cục ảnh Phùng Hà và RIEN'A STC UV Sun Ampoule cho bài phục hồi hàng rào da được tạo ngày 2026-11-20, phiên bản v2, lưu tại Cloudflare CDN."
+    },
+    {
+      "product_id": "fanpage-silver-lid-cream-bntk-30gr",
+      "product_name": "Hũ kem nắp bạc 30gr trong ảnh sản phẩm gốc",
+      "brand": null,
+      "sku": null,
+      "aliases": [],
+      "status": "visual-reference-verified",
+      "canonical_reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "approved_derivative_keys": [
+        "/assets/articles/kem-duong-da-kho-35-cover-v1-20261130-480.webp",
+        "/assets/articles/kem-duong-da-kho-35-cover-v1-20261130-960.webp",
+        "/assets/articles/kem-duong-da-kho-35-cover-v1-20261130-1440.webp",
+        "/assets/articles/kem-duong-da-kho-35-noi-dung-v1-20261130-480.webp",
+        "/assets/articles/kem-duong-da-kho-35-noi-dung-v1-20261130-960.webp",
+        "/assets/articles/kem-duong-da-kho-35-noi-dung-v1-20261130-1440.webp",
+        "/assets/articles/doc-thanh-phan-kem-duong-35-noi-dung-v1-20261130-480.webp",
+        "/assets/articles/doc-thanh-phan-kem-duong-35-noi-dung-v1-20261130-960.webp",
+        "/assets/articles/doc-thanh-phan-kem-duong-35-noi-dung-v1-20261130-1440.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-480.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-960.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-1440.webp",
+        "/assets/articles/doc-thanh-phan-kem-duong-35-cover-v1-20261130-480.webp",
+        "/assets/articles/doc-thanh-phan-kem-duong-35-cover-v1-20261130-960.webp",
+        "/assets/articles/doc-thanh-phan-kem-duong-35-cover-v1-20261130-1440.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-noi-dung-v1-20261130-480.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-noi-dung-v1-20261130-960.webp",
+        "/assets/articles/kem-duong-ngay-dem-35-noi-dung-v1-20261130-1440.webp"
+      ],
+      "cdn_urls": [
+        "https://cdn.phunghakorea.com/assets/fanpage-service-3.jpg"
+      ],
+      "sha256": {
+        "/assets/fanpage-service-3.jpg": "de10007eb01e6e49ba8637aa09a15ef5ab29ad4e3f91c624a9c5e237a8cede00"
+      },
+      "verified_at": "2026-11-30T15:55:18.529956+00:00",
+      "notes": "Ảnh gốc fanpage cho thấy hũ kem màu vàng nhạt, nắp bạc, chữ Hàn, 30gr và ký hiệu BNTK. Chỉ xác minh nhận diện bao bì để làm tham chiếu hình ảnh; chưa xác minh toàn bộ INCI, tên thương hiệu pháp lý, công dụng, tồn kho hoặc độ phù hợp với loại da. Không lấy nội dung quảng cáo trong ảnh làm chứng cứ khoa học."
     }
   ],
   "derivative_reference_semantics": "approved_derivative_keys records use of an original photo as a reference. It does not imply every derivative depicts the product. asset_provenance explicitly distinguishes portrait reference and visible product packaging.",
@@ -339,6 +381,333 @@
         "/assets/fanpage-service-2.jpg"
       ],
       "generation_reference_status": "not recovered; this record documents visual comparison only"
+    },
+    {
+      "key": "/assets/articles/kem-duong-da-kho-35-cover-v1-20261130-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-da-kho-35-cover-v1-20261130-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-da-kho-35-cover-v1-20261130-1440.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-da-kho-35-noi-dung-v1-20261130-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-da-kho-35-noi-dung-v1-20261130-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-da-kho-35-noi-dung-v1-20261130-1440.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/doc-thanh-phan-kem-duong-35-noi-dung-v1-20261130-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/doc-thanh-phan-kem-duong-35-noi-dung-v1-20261130-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/doc-thanh-phan-kem-duong-35-noi-dung-v1-20261130-1440.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr",
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr",
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-1440.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr",
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/doc-thanh-phan-kem-duong-35-cover-v1-20261130-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/doc-thanh-phan-kem-duong-35-cover-v1-20261130-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/doc-thanh-phan-kem-duong-35-cover-v1-20261130-1440.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-ngay-dem-35-noi-dung-v1-20261130-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-ngay-dem-35-noi-dung-v1-20261130-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/kem-duong-ngay-dem-35-noi-dung-v1-20261130-1440.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg",
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-11-30",
+      "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
+      "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
     }
   ]
 }

@@ -45,10 +45,27 @@ export function imageKey(value) {
   return /^\/assets\/[a-zA-Z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/.test(key) ? key : null;
 }
 
-export function checkPublication({ root = process.cwd(), article, date, mode = 'publish' } = {}) {
+export function parsePublicationBatch(value) {
+  const match = typeof value === 'string' && value.match(/^(\d{4}-\d{2}-\d{2}):([a-z0-9]+(?:-[a-z0-9]+)*(?:,[a-z0-9]+(?:-[a-z0-9]+)*)+)$/);
+  if (!match) throw new Error('Invalid publication batch; use YYYY-MM-DD:slug-a,slug-b with at least two distinct slugs');
+  const [, date, list] = match;
+  const time = Date.parse(date + 'T00:00:00Z');
+  if (!Number.isFinite(time) || new Date(time).toISOString().slice(0, 10) !== date) throw new Error('Invalid publication batch date');
+  const slugs = list.split(',').sort();
+  if (new Set(slugs).size !== slugs.length) throw new Error('Duplicate slug in publication batch');
+  return { date, slugs };
+}
+
+export function checkPublication({ root = process.cwd(), article, date, mode = 'publish', publicationBatch } = {}) {
   const errors = checkPrivateState(root);
   const add = s => errors.push(s);
   if (!['publish', 'update'].includes(mode)) add('Unknown publication mode: ' + mode);
+  let batch;
+  if (publicationBatch !== undefined) {
+    try { batch = parsePublicationBatch(publicationBatch); }
+    catch (error) { add(error.message); }
+    if (!article || mode !== 'publish') add('Publication batch requires a new article candidate');
+  }
   const dir = path.join(root, 'content/articles');
   if (!fs.existsSync(dir)) return { ok: false, articleCount: 0, errors: ['Missing content/articles'] };
   const records = [];
@@ -56,6 +73,10 @@ export function checkPublication({ root = process.cwd(), article, date, mode = '
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*\.md$/.test(f)) add('Invalid article filename: ' + f);
     try { records.push({ file: f, slug: f.slice(0, -3), ...parseFrontMatter(fs.readFileSync(path.join(dir, f), 'utf8'), f) }); }
     catch(e) { add(e.message); }
+  }
+  if (batch) {
+    const sameDaySlugs = records.filter(record => record.meta.date === batch.date).map(record => record.slug).sort();
+    if (JSON.stringify(sameDaySlugs) !== JSON.stringify(batch.slugs)) add('Publication batch must match every article on its exact date');
   }
   const sitemap = path.join(root, 'public/sitemap.xml');
   if (!fs.existsSync(sitemap)) add('Missing generated public/sitemap.xml; run npm run generate first');
@@ -80,7 +101,9 @@ export function checkPublication({ root = process.cwd(), article, date, mode = '
         if (r.meta.updated && (!/^\d{4}-\d{2}-\d{2}$/.test(r.meta.updated) || r.meta.updated < r.meta.date)) add('Invalid candidate updated date');
         const expectedDate = mode === 'update' ? r.meta.updated : r.meta.date;
         if (date && date !== expectedDate) add('Candidate date does not match ' + (mode === 'update' ? 'update' : 'publish') + ' date: ' + date);
-        if (mode === 'publish' && records.filter(x => x.meta.date === r.meta.date).length > 1) add('daily limit: more than one article with date ' + r.meta.date);
+        const inBatch = batch?.date === r.meta.date && batch.slugs.includes(r.slug);
+        if (batch && !inBatch) add('Candidate is outside the declared publication batch');
+        if (mode === 'publish' && records.filter(x => x.meta.date === r.meta.date).length > 1 && !inBatch) add('daily limit: more than one article with date ' + r.meta.date);
         if (records.some(x => x.file !== r.file && x.meta.title?.toLocaleLowerCase('vi') === r.meta.title?.toLocaleLowerCase('vi'))) add('Duplicate exact title');
         if (!/^##\s+\S/m.test(r.body)) add('Missing H2 section');
         if (!/\]\(https?:\/\/(?!phunghakorea\.com|cdn\.phunghakorea\.com)[^)]+\)/.test(r.body)) add('Missing external source');
@@ -124,6 +147,10 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   for (let i = 2; i < process.argv.length; i++) {
     if (process.argv[i] === '--article') opts.article = process.argv[++i];
     else if (process.argv[i] === '--date') opts.date = process.argv[++i];
+    else if (process.argv[i] === '--publication-batch') {
+      if (!process.argv[i + 1] || process.argv[i + 1].startsWith('--')) { console.error('Missing publication batch value'); process.exit(2); }
+      opts.publicationBatch = process.argv[++i];
+    }
     else if (process.argv[i] === '--update') opts.mode = 'update';
     else if (process.argv[i] === '--root') opts.root = path.resolve(process.argv[++i]);
     else { console.error('Unknown argument: ' + process.argv[i]); process.exit(2); }

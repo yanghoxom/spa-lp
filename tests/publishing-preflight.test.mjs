@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { checkPublication, checkPrivateState, imageKey, parseFrontMatter } from '../site/publishing-preflight.mjs';
+import { checkPublication, checkPrivateState, imageKey, parseFrontMatter, parsePublicationBatch } from '../site/publishing-preflight.mjs';
 
 const COVER='/assets/articles/test-cover-v1-1440.webp';
 const INNER='/assets/articles/test-inner-v1-960.webp';
@@ -53,6 +53,30 @@ test('blocks second same-day article',t=>{
   f.put('public/sitemap.xml','<urlset><url><loc>https://phunghakorea.com/kien-thuc/test-post/</loc></url><url><loc>https://phunghakorea.com/kien-thuc/second-post/</loc></url></urlset>');
   const r=checkPublication({root:f.root,article:'content/articles/test-post.md',date:'2026-11-21'});
   assert.ok(r.errors.some(x=>x.includes('daily limit')));
+});
+
+test('explicit publication batch allows only the exact date and complete slug set', t => {
+  const f = fixture(); t.after(f.cleanup);
+  f.put('content/articles/second-post.md', f.article.replace('Test title', 'Second title'));
+  f.put('content/articles/third-post.md', f.article.replace('Test title', 'Third title'));
+  f.put('public/sitemap.xml', '<urlset>' + ['test-post', 'second-post', 'third-post'].map(slug => '<url><loc>https://phunghakorea.com/kien-thuc/' + slug + '/</loc></url>').join('') + '</urlset>');
+  const options = { root: f.root, article: 'content/articles/test-post.md', date: '2026-11-21' };
+  const publicationBatch = '2026-11-21:test-post,second-post,third-post';
+  assert.equal(checkPublication({ ...options, publicationBatch }).ok, true);
+  assert.ok(checkPublication(options).errors.some(error => error.includes('daily limit')));
+  for (const invalid of ['2026-11-22:test-post,second-post,third-post', '2026-11-21:test-post,second-post', '2026-11-21:other-post,second-post,third-post']) {
+    assert.equal(checkPublication({ ...options, publicationBatch: invalid }).ok, false, invalid);
+  }
+  f.put('infra/media-manifest.json', '{}');
+  const missingImages = checkPublication({ ...options, publicationBatch });
+  assert.ok(missingImages.errors.some(error => error.includes('valid manifest')));
+  assert.ok(missingImages.requiresExternalVerification.some(item => item.includes('verify_media')));
+});
+
+test('malformed, duplicated or impossible-date publication declarations fail closed', () => {
+  for (const value of ['', '2026-11-21:test-post', '2026-11-21:test-post,test-post', '2026-02-30:test-post,second-post', '2026-11-21:../test-post,second-post', { date: '2026-11-21', slugs: ['test-post', 'second-post'] }]) {
+    assert.throws(() => parsePublicationBatch(value), /publication batch/i);
+  }
 });
 
 test('updates keep historical publication dates without counting them as new publications', t => {
