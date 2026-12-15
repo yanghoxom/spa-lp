@@ -24,7 +24,7 @@
     "SERVER_ORIGIN": "https://phungha-media-mcp.tieugia969719.workers.dev",
     "CDN_BASE_URL": "https://cdn.phunghakorea.com",
     "MAX_IMAGE_BYTES": "10000000",
-    "ACCESS_TEAM_DOMAIN": "https://qidianvp.cloudflareaccess.com",
+    "ACCESS_TEAM_DOMAIN": "https://lembem.cloudflareaccess.com",
     "ACCESS_AUD": "237815b1a08662e3681e9191e65d277d8c01dc6a1d50f0408bd6d84ec6607482",
     "DOWNLOAD_ALLOWED_HOSTS": "cdn.phunghakorea.com,files.oaiusercontent.com"
   },
