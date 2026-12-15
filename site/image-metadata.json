@@ -528,5 +528,45 @@
     "width": 1440,
     "height": 960,
     "sha256": "531bac3766462ae7b6c2b4127ca3e56e66278f813aa55723e58650cf7a31d8da"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-guong-v1-480.webp": {
+    "width": 480,
+    "height": 720,
+    "sha256": "ed85320973cdd6b42df1df47dd8388618cea1f196d509f0f5e7d4049c8a6411b"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-guong-v1-960.webp": {
+    "width": 960,
+    "height": 1440,
+    "sha256": "ace417c72f5cbdeb5aa94184d98633def29ab2430163715a36fe40a4f778c4b8"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-bong-ram-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "f47b372278139d1b89b85531f489bc9e880f3cb1ac09cf5ceff450bf52c3920f"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-bong-ram-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "45e78bb27e245b773b11d0f5bb9500f2f123014eac5d67cbb2d335fbeaa4963d"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-tui-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "b1583c384fc06b6b005e7a34378ac8c6c224329dad907344e06916babc1a6284"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-tui-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "7ba760c6f050905f2b8d9512b418a9f615766cd550c14ace479979e86c747180"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-cover-v2-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "2ac984efc9732881e9dceba971557cd1997273792a7d66f54a2205606694a0ab"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-cover-v2-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "7f430b94ededa13596db22e96a8dba62635ca4054a3220611ac661f78c12ae00"
   }
 }
