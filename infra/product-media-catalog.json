@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T15:55:18.529956+00:00",
+  "updated_at": "2026-12-16",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -708,6 +708,70 @@
       "visual_reviewed_at": "2026-11-30",
       "review_scope": "Compared facial characteristics and main packaging with original photographs. Fine redrawn print is not a pixel-exact reproduction and is not evidence of ingredients, specifications or efficacy.",
       "generation_reference_status": "Both original portrait and product images supplied to image generation; no earlier article image used as identity reference."
+    },
+    {
+      "key": "/assets/articles/thoa-lai-chong-nang-trang-diem-boi-lai-v2-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-16",
+      "review_scope": "Bottle silhouette, chrome pump, logo, and main label compared against original. Sample texture is illustrative, not a verified specification or dose. No face used.",
+      "generation_reference_status": "Original product photograph supplied during image generation."
+    },
+    {
+      "key": "/assets/articles/thoa-lai-chong-nang-trang-diem-boi-lai-v2-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-16",
+      "review_scope": "Bottle silhouette, chrome pump, logo, and main label compared against original. Sample texture is illustrative, not a verified specification or dose. No face used.",
+      "generation_reference_status": "Original product photograph supplied during image generation."
+    },
+    {
+      "key": "/assets/articles/thoa-lai-chong-nang-trang-diem-thao-tac-v2-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-16",
+      "review_scope": "Bottle silhouette, chrome pump, logo, and main label compared against original. Sample texture is illustrative, not a verified specification or dose. No face used.",
+      "generation_reference_status": "Original product photograph supplied during image generation."
+    },
+    {
+      "key": "/assets/articles/thoa-lai-chong-nang-trang-diem-thao-tac-v2-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-16",
+      "review_scope": "Bottle silhouette, chrome pump, logo, and main label compared against original. Sample texture is illustrative, not a verified specification or dose. No face used.",
+      "generation_reference_status": "Original product photograph supplied during image generation."
     }
   ]
 }

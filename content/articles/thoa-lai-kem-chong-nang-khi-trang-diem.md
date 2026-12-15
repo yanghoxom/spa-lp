@@ -2,6 +2,7 @@
 title: Thoa lại kem chống nắng khi trang điểm mà không bôi thiếu
 description: Đang trang điểm, khi nào cần thoa lại kem chống nắng? Cùng Hà chọn cách phù hợp trước bữa trưa ngoài trời, lúc đi đường hoặc khi lớp nền đã trôi.
 date: 2026-12-16
+updated: 2026-12-16
 category: Nám & chống nắng
 readingTime: 6 phút đọc
 accent: gold
@@ -21,7 +22,7 @@ Chị thử nghĩ theo lịch trong ngày:
 - **Ở ngoài trời phần lớn buổi chiều:** mang theo kem để thoa lại theo mốc hai giờ; nếu bơi hoặc đổ mồ hôi, làm theo hướng dẫn thoa lại trên nhãn.
 - **Dự tiệc ngoài trời, lớp nền cần chỉn chu:** chuẩn bị sẵn vài phút để dặm lại nền sau chống nắng. Lúc phải chọn, ưu tiên lớp chống nắng đủ hơn là giữ nguyên nền.
 
-![Túi vải, khăn giấy và gương nhỏ ở cạnh cửa, sẵn sàng cho lúc ra ngoài](/assets/articles/thoa-lai-chong-nang-trang-diem-tui-v1-960.webp)
+![Chai chống nắng RIEN’A STC UV SUN AMPOULE đặt cạnh gương để thoa lại giữa ngày](/assets/articles/thoa-lai-chong-nang-trang-diem-boi-lai-v2-960.webp)
 
 ## Cách thoa lại khi lớp nền vẫn còn đẹp
 
@@ -47,7 +48,7 @@ Khi lớp nền đã trôi vì mồ hôi hoặc thoa kem lên cứ bị loang, c
 
 Nếu hôm đó chị biết mình có lịch ngoài trời, chọn một lớp nền mỏng, mang theo kem chống nắng và chỉ dặm lại phần thật sự cần. Ưu tiên chống nắng **phổ rộng SPF từ 30 trở lên**, có khả năng kháng nước khi đổ mồ hôi hoặc đi bơi. Kết hợp mũ rộng vành, kính bảo vệ UV và bóng râm thay vì chỉ trông vào mỹ phẩm. Nếu chị đang quan tâm tới nám hoặc sạm, xem thêm [cách bảo vệ da dễ tăng sắc tố khi ra nắng](/kien-thuc/da-nam-sam-chong-nang-the-nao/).
 
-![Mũ rộng vành và kính râm đặt trên ghế đá trong bóng mát](/assets/articles/thoa-lai-chong-nang-trang-diem-bong-ram-v1-960.webp)
+![Chai chống nắng RIEN’A và một chấm kem trên mu bàn tay để thấy kết cấu](/assets/articles/thoa-lai-chong-nang-trang-diem-thao-tac-v2-960.webp)
 
 Chị đang có một loại kem chống nắng dùng rất ổn nhưng cứ dặm lên là nền bị loang? Chị có thể [kể Hà nghe các lớp đang dùng](/tu-van-da/) để cùng xem nên chỉnh bước nào trước khi mua thêm. Nếu da đỏ, rát hoặc kích ứng kéo dài khi dùng mỹ phẩm, nên ngừng sản phẩm nghi gây phản ứng và trao đổi với bác sĩ da liễu.
 

@@ -568,5 +568,25 @@
     "width": 960,
     "height": 640,
     "sha256": "7f430b94ededa13596db22e96a8dba62635ca4054a3220611ac661f78c12ae00"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-boi-lai-v2-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "04d034da59ad8cb9f99524f5e639810dadc0ecfe933815c241d7f6ff2bb5f742"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-boi-lai-v2-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "320763f7a2de6c37fd92734df3975b32adc99165a8a61e3e3f5eebbbc04d5996"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-thao-tac-v2-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "ebe4ee5e38b89d8b0752bcf6f5451697fd021e36f063a379bf6f3357bcac7d20"
+  },
+  "/assets/articles/thoa-lai-chong-nang-trang-diem-thao-tac-v2-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "4d47f1f1ed4a82ee64f9cf550785f4b01a7cb7a604ebffda34a628ece982116c"
   }
 }
