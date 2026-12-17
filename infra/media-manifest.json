@@ -898,5 +898,45 @@
     "size": 25630,
     "sha256": "4d47f1f1ed4a82ee64f9cf550785f4b01a7cb7a604ebffda34a628ece982116c",
     "contentType": "image/webp"
+  },
+  "/assets/articles/kem-chong-nang-het-han-bao-quan-v1-480.webp": {
+    "size": 10334,
+    "sha256": "4c38cdc104ce3f454ea5d736d559af92c02cb964a4b3e2f27037b7eeb81effc1",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-chong-nang-het-han-bao-quan-v1-960.webp": {
+    "size": 30674,
+    "sha256": "1c8e801b3eb03c8e3f08932806ba151f83079a1b00907059b5e8b4f079284bb4",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-chong-nang-het-han-bia-v1-480.webp": {
+    "size": 18764,
+    "sha256": "10b54fa2bafa3f5b2a9a087ec7ef8e380331ed55a6f18fb2aa9dc251cf4e20d6",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-chong-nang-het-han-bia-v1-960.webp": {
+    "size": 58842,
+    "sha256": "d75746f19172d183a5b03a022040f0ee38c9268e4a31ad447dc27b2e5a39b439",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-chong-nang-het-han-doc-nhan-v1-480.webp": {
+    "size": 7852,
+    "sha256": "d1fa7657004c2914114af4a5aa11e5d8ac7ccaa064d5e67161f44fdbe7b6d7c2",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-chong-nang-het-han-doc-nhan-v1-960.webp": {
+    "size": 21026,
+    "sha256": "40996e1310b84ee7e4b4172aff29bb2a0ce73ca222126431fa26804cfddf2c91",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-chong-nang-het-han-ghi-ngay-v1-480.webp": {
+    "size": 14512,
+    "sha256": "a8f469d2efdd59f09566c19455b14c90045a0fb6e46cf6b3666ac1f2b39f3df3",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-chong-nang-het-han-ghi-ngay-v1-960.webp": {
+    "size": 60980,
+    "sha256": "065adf87b70c6ae5979f4cfecd8c755dce78b4aa1cc99f35115bd6879d2ab68b",
+    "contentType": "image/webp"
   }
 }

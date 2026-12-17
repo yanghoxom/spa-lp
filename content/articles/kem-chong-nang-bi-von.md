@@ -2,6 +2,7 @@
 title: Kem chống nắng bị vón: 7 bước tìm nguyên nhân mà không bôi thiếu
 description: Cách xử lý kem chống nắng bị vón theo từng lớp, giảm ma sát và thử lại routine mà không hy sinh lượng chống nắng cần thiết.
 date: 2026-11-15
+updated: 2026-12-17
 category: Nám & chống nắng
 readingTime: 9 phút đọc
 cover: /assets/articles/kem-chong-nang-bi-von-cover-v1-1440.webp
@@ -23,7 +24,7 @@ Vón, “ra ghét” hay pilling là khi sản phẩm tạo thành những sợi
 
 - **Vệt trắng:** lớp chống nắng vẫn bám trên da nhưng để lại màu trắng hoặc không đều màu.
 - **Bong da:** mảng da khô có thể xuất hiện cả khi chưa bôi sản phẩm và thường đi kèm cảm giác căng hoặc rát.
-- **Kết tủa trong bao bì:** sản phẩm đã tách lớp, đổi mùi, đổi màu hoặc có hạt ngay khi lấy ra khỏi tuýp cần được kiểm tra theo nhãn và hạn dùng.
+- **Kem thay đổi ngay trong bao bì:** nếu kem vừa lấy ra đã tách lớp bất thường, đổi mùi, đổi màu hoặc có hạt khác hẳn bình thường, đừng cố tán lên da để thử. Xem [cách kiểm tra hạn và dấu hiệu kem không còn nên dùng](/kien-thuc/kem-chong-nang-het-han/).
 - **Kích ứng:** đỏ, nóng, ngứa, châm chích kéo dài hoặc sưng không phải là vấn đề trang điểm đơn thuần.
 
 Một [nghiên cứu năm 2024 về hiện tượng mỹ phẩm bị vón](https://pmc.ncbi.nlm.nih.gov/articles/PMC11294729/) theo dõi 528 phụ nữ 20-49 tuổi tại Quảng Châu khi thoa nhiều lớp sản phẩm. Có 217 người, tương đương 41%, gặp hiện tượng vón trong điều kiện thử nghiệm; phần lớn lần vón được ghi nhận sau bước chống nắng. Chà theo chuyển động tròn hoặc đường thẳng tạo nhiều lần vón nhất trong các cách thoa được thử.

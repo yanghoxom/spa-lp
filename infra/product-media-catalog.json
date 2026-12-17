@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -772,6 +772,136 @@
       "visual_reviewed_at": "2026-12-16",
       "review_scope": "Bottle silhouette, chrome pump, logo, and main label compared against original. Sample texture is illustrative, not a verified specification or dose. No face used.",
       "generation_reference_status": "Original product photograph supplied during image generation."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-het-han-bao-quan-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-17",
+      "review_scope": "Compared bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-het-han-bao-quan-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-17",
+      "review_scope": "Compared bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-het-han-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-17",
+      "review_scope": "Compared facial characteristics, bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-het-han-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait",
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-17",
+      "review_scope": "Compared facial characteristics, bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-het-han-doc-nhan-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-17",
+      "review_scope": "Compared bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-het-han-doc-nhan-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-17",
+      "review_scope": "Compared bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-het-han-ghi-ngay-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-17",
+      "review_scope": "Compared bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-het-han-ghi-ngay-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-17",
+      "review_scope": "Compared bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
     }
   ]
 }
