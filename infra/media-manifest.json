@@ -938,5 +938,25 @@
     "size": 60980,
     "sha256": "065adf87b70c6ae5979f4cfecd8c755dce78b4aa1cc99f35115bd6879d2ab68b",
     "contentType": "image/webp"
+  },
+  "/assets/articles/chong-nang-trong-nha-bia-v1-480.webp": {
+    "size": 21088,
+    "sha256": "24cce72319c17ce22b569d48f09c2841a014e89ba286e7835b2f4636fc0f8cea",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/chong-nang-trong-nha-bia-v1-960.webp": {
+    "size": 64500,
+    "sha256": "d86900241c501928e0bfd08614cae5d1e7011f32b3f881634fa90b751b82f266",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/chong-nang-trong-nha-ra-ngoai-v2-480.webp": {
+    "size": 18518,
+    "sha256": "6af95e44b9381ae493ed59955ba6b5ceed1ac28afeec427d8db4d09009db30fa",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/chong-nang-trong-nha-ra-ngoai-v2-960.webp": {
+    "size": 52236,
+    "sha256": "2e39930dcedff9647d1b0380cde4db94ec5920faf20d83feed8197957892a412",
+    "contentType": "image/webp"
   }
 }

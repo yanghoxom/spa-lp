@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -902,6 +902,66 @@
       "visual_reviewed_at": "2026-12-17",
       "review_scope": "Compared bottle silhouette, chrome pump, logo, and main label against the original photograph. Redrawn fine print is not evidence of ingredients, specifications, shelf life or efficacy.",
       "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen; no earlier generated article illustration used."
+    },
+    {
+      "key": "/assets/articles/chong-nang-trong-nha-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-18",
+      "review_scope": "Owner likeness compared with the original, which was used as a face reference only.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-trong-nha-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-18",
+      "review_scope": "Owner likeness compared with the original, which was used as a face reference only.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-trong-nha-ra-ngoai-v2-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-18",
+      "review_scope": "Packaging silhouette, chrome cap and visible branding compared with the original; not evidence of formula, efficacy or directions.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-trong-nha-ra-ngoai-v2-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-18",
+      "review_scope": "Packaging silhouette, chrome cap and visible branding compared with the original; not evidence of formula, efficacy or directions.",
+      "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen."
     }
   ]
 }
