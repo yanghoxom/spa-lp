@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -962,6 +962,66 @@
       "visual_reviewed_at": "2026-12-18",
       "review_scope": "Packaging silhouette, chrome cap and visible branding compared with the original; not evidence of formula, efficacy or directions.",
       "generation_reference_status": "Authentic owner and product photograph supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/kem-duong-khi-da-con-am-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-19",
+      "review_scope": "Owner portrait likeness and touch of towel; product not depicted.",
+      "generation_reference_status": "Authentic original owner reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/kem-duong-khi-da-con-am-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-19",
+      "review_scope": "Owner portrait likeness and touch of towel; product not depicted.",
+      "generation_reference_status": "Authentic original owner reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/kem-duong-khi-da-con-am-doc-nhan-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-19",
+      "review_scope": "Closed jar silhouette, cap and visible branding compared against original. Not evidence of ingredients, efficacy, skin-type suitability or product directions.",
+      "generation_reference_status": "Authentic original product reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/kem-duong-khi-da-con-am-doc-nhan-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-19",
+      "review_scope": "Closed jar silhouette, cap and visible branding compared against original. Not evidence of ingredients, efficacy, skin-type suitability or product directions.",
+      "generation_reference_status": "Authentic original product reference supplied to ImageGen."
     }
   ]
 }
