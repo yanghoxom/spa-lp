@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -1021,6 +1021,66 @@
       "illustration": true,
       "visual_reviewed_at": "2026-12-19",
       "review_scope": "Closed jar silhouette, cap and visible branding compared against original. Not evidence of ingredients, efficacy, skin-type suitability or product directions.",
+      "generation_reference_status": "Authentic original product reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-co-tai-bia-v2-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-20",
+      "review_scope": "Owner portrait likeness and outer ear and exposed neck visible; product not depicted.",
+      "generation_reference_status": "Authentic original owner reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-co-tai-bia-v2-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-20",
+      "review_scope": "Owner portrait likeness and outer ear and exposed neck visible; product not depicted.",
+      "generation_reference_status": "Authentic original owner reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-co-tai-vung-ho-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-20",
+      "review_scope": "RIEN’A bottle shape, front silver pump and visible branding compared against original. No application or product-specific claim depicted.",
+      "generation_reference_status": "Authentic original product reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-co-tai-vung-ho-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-20",
+      "review_scope": "RIEN’A bottle shape, front silver pump and visible branding compared against original. No application or product-specific claim depicted.",
       "generation_reference_status": "Authentic original product reference supplied to ImageGen."
     }
   ]

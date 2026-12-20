@@ -668,5 +668,25 @@
     "width": 960,
     "height": 640,
     "sha256": "b90d506a6f0f682801b08ef919bce8565c37cef1bc333b4ac04ded41f4def86d"
+  },
+  "/assets/articles/chong-nang-co-tai-bia-v2-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "facd6ed08f1dd8395eed4c2fdfc46f07df0c3002b20420956d2249005193fd7d"
+  },
+  "/assets/articles/chong-nang-co-tai-bia-v2-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "34929421ad78655a63da1f4c53a8af66691811434aa69831e044a07801f53108"
+  },
+  "/assets/articles/chong-nang-co-tai-vung-ho-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "9f7980ee8a94dffc15c7f46fb817e9a90c1cb1470a57ed10c61bceba857beca6"
+  },
+  "/assets/articles/chong-nang-co-tai-vung-ho-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "16cb293cd762b3586eb6752088278b4e185be1ea6f967b452fd9c64cefd392d0"
   }
 }
