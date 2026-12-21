@@ -998,5 +998,25 @@
     "size": 23926,
     "sha256": "16cb293cd762b3586eb6752088278b4e185be1ea6f967b452fd9c64cefd392d0",
     "contentType": "image/webp"
+  },
+  "/assets/articles/tay-trang-kem-chong-nang-bia-v1-480.webp": {
+    "size": 15254,
+    "sha256": "33121c3bd9a4401875cce83211e66d777d69860740e338bddfe27d3727ae4b39",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/tay-trang-kem-chong-nang-bia-v1-960.webp": {
+    "size": 50012,
+    "sha256": "39db9c7c962709cbad983d43a26eb0b95fa39061cc699ae417ab8ac2ca94ad7a",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/tay-trang-kem-chong-nang-doc-nhan-v1-480.webp": {
+    "size": 14898,
+    "sha256": "b1339d1b001d67aa3f4b93edebff7e66702af500f0e636e6eb6b65c659984aeb",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/tay-trang-kem-chong-nang-doc-nhan-v1-960.webp": {
+    "size": 38830,
+    "sha256": "d5825adc01dc86d1b38e60f5a6e45b465d5ee927fa2e502850ee5d0b92118d0e",
+    "contentType": "image/webp"
   }
 }

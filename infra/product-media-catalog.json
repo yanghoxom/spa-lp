@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -1082,6 +1082,66 @@
       "visual_reviewed_at": "2026-12-20",
       "review_scope": "RIEN’A bottle shape, front silver pump and visible branding compared against original. No application or product-specific claim depicted.",
       "generation_reference_status": "Authentic original product reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/tay-trang-kem-chong-nang-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-21",
+      "review_scope": "Owner portrait likeness at basin illustrating gentle cleansing; no product depicted.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/tay-trang-kem-chong-nang-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-21",
+      "review_scope": "Owner portrait likeness at basin illustrating gentle cleansing; no product depicted.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/tay-trang-kem-chong-nang-doc-nhan-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-21",
+      "review_scope": "Bottle silhouette, chrome pump and original front label compared; no water resistance or cleansing claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/tay-trang-kem-chong-nang-doc-nhan-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-21",
+      "review_scope": "Bottle silhouette, chrome pump and original front label compared; no water resistance or cleansing claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]
 }
