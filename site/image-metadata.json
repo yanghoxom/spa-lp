@@ -708,5 +708,25 @@
     "width": 960,
     "height": 640,
     "sha256": "d5825adc01dc86d1b38e60f5a6e45b465d5ee927fa2e502850ee5d0b92118d0e"
+  },
+  "/assets/articles/lay-kem-duong-trong-hu-bia-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "d810cdeb385a4dc3e0e2560e5a294ffda1dc91f5b8910f85c05a299dc13d38fb"
+  },
+  "/assets/articles/lay-kem-duong-trong-hu-bia-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "35a7c08247cf10202493d06eb4e6dc67d6244801f90f7d82c1cdc02bf41cd512"
+  },
+  "/assets/articles/lay-kem-duong-trong-hu-dong-nap-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "ff5f0df2d820507ce63960c26ea325da3b8f3084dfa4e049874190468c2bb3f7"
+  },
+  "/assets/articles/lay-kem-duong-trong-hu-dong-nap-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "7e3a57b1aa17bf9c82ccb0e2e4c0291a63223831a7c723c19d7772172df5d611"
   }
 }
