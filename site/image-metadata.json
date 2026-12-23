@@ -728,5 +728,25 @@
     "width": 960,
     "height": 640,
     "sha256": "7e3a57b1aa17bf9c82ccb0e2e4c0291a63223831a7c723c19d7772172df5d611"
+  },
+  "/assets/articles/kem-chong-nang-khang-nuoc-bia-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "13a9ac7625bd452608d4d3eda2d599a8654554d18dd1bdb7db33b44f4d47d184"
+  },
+  "/assets/articles/kem-chong-nang-khang-nuoc-bia-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "3f5db6ae3aa224800b8ceacd2a0b85e995f889a14778030bbaf718e49dd5a82e"
+  },
+  "/assets/articles/kem-chong-nang-khang-nuoc-doc-nhan-v2-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "095d70053daf12fcad1fb27b317d01adc5efd70e73bd35db635845eb66045201"
+  },
+  "/assets/articles/kem-chong-nang-khang-nuoc-doc-nhan-v2-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "b6b6c0536360d004bfa0f1198ed6bf6e9a3d0c62fdd86b40ce9f23cddc4d7d61"
   }
 }

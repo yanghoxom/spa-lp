@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -53,7 +53,9 @@
         "/assets/articles/routine-tuoi-35-noi-dung-v2-20261124-1440.webp",
         "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-480.webp",
         "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-960.webp",
-        "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-1440.webp"
+        "/assets/articles/kem-duong-ngay-dem-35-cover-v1-20261130-1440.webp",
+        "/assets/articles/kem-chong-nang-khang-nuoc-doc-nhan-v2-480.webp",
+        "/assets/articles/kem-chong-nang-khang-nuoc-doc-nhan-v2-960.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-2.jpg"
@@ -1203,6 +1205,66 @@
       "illustration": true,
       "visual_reviewed_at": "2026-12-22",
       "review_scope": "Silver lid, jar silhouette and Korean label compared with original. Illustrates closing the container, not product properties.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-khang-nuoc-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-23",
+      "review_scope": "Owner portrait drying forearm with towel after swimming; no product shown.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-khang-nuoc-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-23",
+      "review_scope": "Owner portrait drying forearm with towel after swimming; no product shown.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-khang-nuoc-doc-nhan-v2-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-23",
+      "review_scope": "Full chrome dispenser, front label and orange brand compared to original. Packaging illustration only: no water-resistance rating inferred.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/kem-chong-nang-khang-nuoc-doc-nhan-v2-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-23",
+      "review_scope": "Full chrome dispenser, front label and orange brand compared to original. Packaging illustration only: no water-resistance rating inferred.",
       "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]
