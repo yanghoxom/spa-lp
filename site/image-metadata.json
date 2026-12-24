@@ -748,5 +748,25 @@
     "width": 960,
     "height": 640,
     "sha256": "b6b6c0536360d004bfa0f1198ed6bf6e9a3d0c62fdd86b40ce9f23cddc4d7d61"
+  },
+  "/assets/articles/chiet-kem-chong-nang-bia-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "94f880dc1c00ed70579d191153e80647791cebbefd939eea909c9903d3736731"
+  },
+  "/assets/articles/chiet-kem-chong-nang-bia-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "4e90d83e73a7a839888afbb7f307c99fd72a935e2f9f69e8e49b1051fe58a195"
+  },
+  "/assets/articles/chiet-kem-chong-nang-chai-goc-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "ef488531b66ebc104fdee5138676681d79fbfa7784aee02239240f1531a4a1da"
+  },
+  "/assets/articles/chiet-kem-chong-nang-chai-goc-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "61c4fbb5feb09a5fa9e3c5faac3593675ef9ba97b5049357675262a516077f0d"
   }
 }
