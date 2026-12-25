@@ -1078,5 +1078,25 @@
     "size": 65414,
     "sha256": "61c4fbb5feb09a5fa9e3c5faac3593675ef9ba97b5049357675262a516077f0d",
     "contentType": "image/webp"
+  },
+  "/assets/articles/kem-duong-am-tu-lanh-bia-v1-480.webp": {
+    "size": 20082,
+    "sha256": "795c4329191a99b2f60f41bea9bcb847f318cf1d14fd86f222be948da711d68e",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-duong-am-tu-lanh-bia-v1-960.webp": {
+    "size": 58896,
+    "sha256": "b81c47b5dfc9438a3fa985b39e74841fa856d8df6c92f363d538198215573c61",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-duong-am-tu-lanh-doc-nhan-v1-480.webp": {
+    "size": 14610,
+    "sha256": "9cb26051f2ddebaa64d44e1e652289b567e53797277ce25a589ea25d9fa4e533",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/kem-duong-am-tu-lanh-doc-nhan-v1-960.webp": {
+    "size": 39200,
+    "sha256": "11a1dd361e15c3d11f4bffdab61620cab2a910dd37917771c7a0f5ddbba13695",
+    "contentType": "image/webp"
   }
 }
