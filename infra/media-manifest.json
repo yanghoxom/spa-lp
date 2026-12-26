@@ -1098,5 +1098,25 @@
     "size": 39200,
     "sha256": "11a1dd361e15c3d11f4bffdab61620cab2a910dd37917771c7a0f5ddbba13695",
     "contentType": "image/webp"
+  },
+  "/assets/articles/chong-nang-va-chong-muoi-bia-v1-480.webp": {
+    "size": 36560,
+    "sha256": "6a396de48c927a310a6f735632921bcf530029d3a970140537d637ad9a2e61e0",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/chong-nang-va-chong-muoi-bia-v1-960.webp": {
+    "size": 99256,
+    "sha256": "bb6dd719ce53fc8f85fe1ab2b94968265429e9a787a4f6e6c177ad1e49ca249d",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-480.webp": {
+    "size": 16244,
+    "sha256": "f46b86ad8e3801cab7a3a308fab709208e5bd8298f108b1d42d99ab81cf3269c",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-960.webp": {
+    "size": 43952,
+    "sha256": "ddb85b6e055fa331f3b985a0b7388ee7e7edbf1b3c065a895e5219dd6d1b10c0",
+    "contentType": "image/webp"
   }
 }

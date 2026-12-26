@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -57,7 +57,9 @@
         "/assets/articles/kem-chong-nang-khang-nuoc-doc-nhan-v2-480.webp",
         "/assets/articles/kem-chong-nang-khang-nuoc-doc-nhan-v2-960.webp",
         "/assets/articles/chiet-kem-chong-nang-chai-goc-v1-480.webp",
-        "/assets/articles/chiet-kem-chong-nang-chai-goc-v1-960.webp"
+        "/assets/articles/chiet-kem-chong-nang-chai-goc-v1-960.webp",
+        "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-480.webp",
+        "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-960.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-2.jpg"
@@ -1389,6 +1391,66 @@
       "illustration": true,
       "visual_reviewed_at": "2026-12-25",
       "review_scope": "Closed jar, silver lid, Korean lettering, root icon, BNTK branding and carton compared with original. Keeping carton for instructions; no storage temperature or other properties inferred.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-va-chong-muoi-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-26",
+      "review_scope": "Owner wearing loose long sleeves before going out to the garden; no product shown.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-va-chong-muoi-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-26",
+      "review_scope": "Owner wearing loose long sleeves before going out to the garden; no product shown.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-26",
+      "review_scope": "RIEN’A bottle illustrates sunscreen as the first step; compare full pump, bottle silhouette, wordmark and main label. No mosquito-repellent function is implied.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-26",
+      "review_scope": "RIEN’A bottle illustrates sunscreen as the first step; compare full pump, bottle silhouette, wordmark and main label. No mosquito-repellent function is implied.",
       "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]
