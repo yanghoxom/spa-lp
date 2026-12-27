@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -102,7 +102,9 @@
         "/assets/articles/lay-kem-duong-trong-hu-dong-nap-v1-480.webp",
         "/assets/articles/lay-kem-duong-trong-hu-dong-nap-v1-960.webp",
         "/assets/articles/kem-duong-am-tu-lanh-doc-nhan-v1-480.webp",
-        "/assets/articles/kem-duong-am-tu-lanh-doc-nhan-v1-960.webp"
+        "/assets/articles/kem-duong-am-tu-lanh-doc-nhan-v1-960.webp",
+        "/assets/articles/duong-the-cho-mat-nhan-v1-480.webp",
+        "/assets/articles/duong-the-cho-mat-nhan-v1-960.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-3.jpg"
@@ -1451,6 +1453,66 @@
       "illustration": true,
       "visual_reviewed_at": "2026-12-26",
       "review_scope": "RIEN’A bottle illustrates sunscreen as the first step; compare full pump, bottle silhouette, wordmark and main label. No mosquito-repellent function is implied.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/duong-the-cho-mat-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-27",
+      "review_scope": "Owner considering cheek and forearm at a vanity; no product shown.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/duong-the-cho-mat-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-27",
+      "review_scope": "Owner considering cheek and forearm at a vanity; no product shown.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/duong-the-cho-mat-nhan-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-27",
+      "review_scope": "Closed BNTK 30gr jar and original carton illustrate front packaging only. Neither product type nor facial use is inferred.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/duong-the-cho-mat-nhan-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-27",
+      "review_scope": "Closed BNTK 30gr jar and original carton illustrate front packaging only. Neither product type nor facial use is inferred.",
       "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]

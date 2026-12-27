@@ -808,5 +808,25 @@
     "width": 960,
     "height": 640,
     "sha256": "ddb85b6e055fa331f3b985a0b7388ee7e7edbf1b3c065a895e5219dd6d1b10c0"
+  },
+  "/assets/articles/duong-the-cho-mat-bia-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "c2db8268025703d5bbc9ba6fd63cc5bbdd558992f1a4e05176cb22155ed4157f"
+  },
+  "/assets/articles/duong-the-cho-mat-bia-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "27ee44bb04e5e6e6403574be2481503aadd8eeb45b7ec296dd7180e7eb2281f5"
+  },
+  "/assets/articles/duong-the-cho-mat-nhan-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "2665c6459ff6a24c81ce8d43d224d54e11211858c1e038363b5a719a5f04140f"
+  },
+  "/assets/articles/duong-the-cho-mat-nhan-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "a9b2c811ccd037f8081f06711c6f61faad1aca2d74766441a7213e886675928d"
   }
 }
