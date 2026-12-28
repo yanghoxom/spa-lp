@@ -1138,5 +1138,25 @@
     "size": 68330,
     "sha256": "a9b2c811ccd037f8081f06711c6f61faad1aca2d74766441a7213e886675928d",
     "contentType": "image/webp"
+  },
+  "/assets/articles/rua-tay-duong-tay-bia-v1-480.webp": {
+    "size": 24718,
+    "sha256": "471256dce9388b862618700d8af31f6e88b857e359672da79311763b236ed690",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/rua-tay-duong-tay-bia-v1-960.webp": {
+    "size": 80668,
+    "sha256": "5890ecd54f483cae910c1c5bbebeb165231b844ff51f391cfbd4783c0ca2d1bc",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/rua-tay-duong-tay-hu-v1-480.webp": {
+    "size": 26516,
+    "sha256": "fe828638615ba4d4e749e2e41d6d3609b1afd7050e1893ad9f2f324d5283617d",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/rua-tay-duong-tay-hu-v1-960.webp": {
+    "size": 77526,
+    "sha256": "1d39f88756c77b2efce890fef15f67747426c05a0078ad16ebf54f0a4c752c15",
+    "contentType": "image/webp"
   }
 }
