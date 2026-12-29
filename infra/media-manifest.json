@@ -1158,5 +1158,25 @@
     "size": 77526,
     "sha256": "1d39f88756c77b2efce890fef15f67747426c05a0078ad16ebf54f0a4c752c15",
     "contentType": "image/webp"
+  },
+  "/assets/articles/troi-ram-chi-so-uv-bia-v1-480.webp": {
+    "size": 27112,
+    "sha256": "4c527aac16fd6a5faa015cda1bb6fcc83254f6773f6a0d90233e65212ed29672",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/troi-ram-chi-so-uv-bia-v1-960.webp": {
+    "size": 83636,
+    "sha256": "79039ce0da8e5cb0e30d4624a784b03781c5c0b5ad0ccf20b190c1b64ae62c3a",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-480.webp": {
+    "size": 23402,
+    "sha256": "2e0876442c4442d01bf41c32fec477aafd6f41b9c7c6741c206e9741cc96d711",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-960.webp": {
+    "size": 70772,
+    "sha256": "45bdf8980f8d5ae94d163539e7a7021de3986faf45e51c4f31eb173721f1c6d4",
+    "contentType": "image/webp"
   }
 }

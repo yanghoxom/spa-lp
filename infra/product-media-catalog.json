@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -59,7 +59,9 @@
         "/assets/articles/chiet-kem-chong-nang-chai-goc-v1-480.webp",
         "/assets/articles/chiet-kem-chong-nang-chai-goc-v1-960.webp",
         "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-480.webp",
-        "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-960.webp"
+        "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-960.webp",
+        "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-480.webp",
+        "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-960.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-2.jpg"
@@ -1575,6 +1577,66 @@
       "illustration": true,
       "visual_reviewed_at": "2026-12-28",
       "review_scope": "Closed BNTK jar and matching box on a dry shelf. Only illustrates handling a jar; not a claim of suitability for hands.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/troi-ram-chi-so-uv-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-29",
+      "review_scope": "Owner checks phone at doorway on a cloudy day. No forecast figures or product shown.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/troi-ram-chi-so-uv-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-29",
+      "review_scope": "Owner checks phone at doorway on a cloudy day. No forecast figures or product shown.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-29",
+      "review_scope": "Authentic RIEN’A front packaging next to broad hat, two complementary preparations before going outdoors, not a guarantee of protection.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-29",
+      "review_scope": "Authentic RIEN’A front packaging next to broad hat, two complementary preparations before going outdoors, not a guarantee of protection.",
       "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]
