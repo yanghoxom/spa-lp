@@ -868,5 +868,25 @@
     "width": 960,
     "height": 640,
     "sha256": "45bdf8980f8d5ae94d163539e7a7021de3986faf45e51c4f31eb173721f1c6d4"
+  },
+  "/assets/articles/thu-kem-duong-tester-bia-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "bec575a1b44c2e68620895213099a00be55bb7c91984521e6e1aec9aee292473"
+  },
+  "/assets/articles/thu-kem-duong-tester-bia-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "57326a7d0192b93da2eb7bf88fce9511e8bd2e6bf8f58de90f86f38778034cbc"
+  },
+  "/assets/articles/thu-kem-duong-tester-thu-v1-480.webp": {
+    "width": 480,
+    "height": 320,
+    "sha256": "119820548ada905a68b0aa5f6980334ab0a0e92c4f8a521acc6e807184ab98b7"
+  },
+  "/assets/articles/thu-kem-duong-tester-thu-v1-960.webp": {
+    "width": 960,
+    "height": 640,
+    "sha256": "3745cfef5dab8961dc3c372a2c96ccd61c0412dbc38d9bdbfe90c3421525adb5"
   }
 }

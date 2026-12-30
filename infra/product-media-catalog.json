@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -108,7 +108,9 @@
         "/assets/articles/duong-the-cho-mat-nhan-v1-480.webp",
         "/assets/articles/duong-the-cho-mat-nhan-v1-960.webp",
         "/assets/articles/rua-tay-duong-tay-hu-v1-480.webp",
-        "/assets/articles/rua-tay-duong-tay-hu-v1-960.webp"
+        "/assets/articles/rua-tay-duong-tay-hu-v1-960.webp",
+        "/assets/articles/thu-kem-duong-tester-thu-v1-480.webp",
+        "/assets/articles/thu-kem-duong-tester-thu-v1-960.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-3.jpg"
@@ -1637,6 +1639,66 @@
       "illustration": true,
       "visual_reviewed_at": "2026-12-29",
       "review_scope": "Authentic RIEN’A front packaging next to broad hat, two complementary preparations before going outdoors, not a guarantee of protection.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/thu-kem-duong-tester-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-30",
+      "review_scope": "Owner considers a wrapped applicator at a shop counter; no product, store or use claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/thu-kem-duong-tester-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-30",
+      "review_scope": "Owner considers a wrapped applicator at a shop counter; no product, store or use claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/thu-kem-duong-tester-thu-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-30",
+      "review_scope": "Closed authentic BNTK jar and box beside an individually wrapped disposable spatula; package identity only, not a used tester or product claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/thu-kem-duong-tester-thu-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-30",
+      "review_scope": "Closed authentic BNTK jar and box beside an individually wrapped disposable spatula; package identity only, not a used tester or product claim.",
       "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]
