@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -61,7 +61,9 @@
         "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-480.webp",
         "/assets/articles/chong-nang-va-chong-muoi-buoc-dau-v1-960.webp",
         "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-480.webp",
-        "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-960.webp"
+        "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-960.webp",
+        "/assets/articles/son-co-mau-va-spf-nhan-v1-480.webp",
+        "/assets/articles/son-co-mau-va-spf-nhan-v1-960.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-2.jpg"
@@ -1699,6 +1701,66 @@
       "illustration": true,
       "visual_reviewed_at": "2026-12-30",
       "review_scope": "Closed authentic BNTK jar and box beside an individually wrapped disposable spatula; package identity only, not a used tester or product claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/son-co-mau-va-spf-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-31",
+      "review_scope": "Owner checks an ordinary lipstick before an outing; no visible SPF or performance claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/son-co-mau-va-spf-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-31",
+      "review_scope": "Owner checks an ordinary lipstick before an outing; no visible SPF or performance claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/son-co-mau-va-spf-nhan-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-31",
+      "review_scope": "Original genuine RIEN’A sunscreen front and a separate closed unbranded lipstick illustrating separate labels, no lip use claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/son-co-mau-va-spf-nhan-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2026-12-31",
+      "review_scope": "Original genuine RIEN’A sunscreen front and a separate closed unbranded lipstick illustrating separate labels, no lip use claim.",
       "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]

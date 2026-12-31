@@ -1198,5 +1198,25 @@
     "size": 60442,
     "sha256": "3745cfef5dab8961dc3c372a2c96ccd61c0412dbc38d9bdbfe90c3421525adb5",
     "contentType": "image/webp"
+  },
+  "/assets/articles/son-co-mau-va-spf-bia-v1-480.webp": {
+    "size": 20562,
+    "sha256": "fb995ab1692836c15db03e78eeb8766e6441c0cc46a75f5173e180fc789f1888",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/son-co-mau-va-spf-bia-v1-960.webp": {
+    "size": 65614,
+    "sha256": "287312b841d208a397a410a88819c573de60d2f19d67358b9819a4ef14a22fca",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/son-co-mau-va-spf-nhan-v1-480.webp": {
+    "size": 11590,
+    "sha256": "58a7ddd39fca77b312bd1a6706ef7c7086a3380bc6908d0f6e0138085e0bb31b",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/son-co-mau-va-spf-nhan-v1-960.webp": {
+    "size": 34846,
+    "sha256": "79ca29389a032edf3b92db4c84560afa40d51432194561144b817ca21d3e8bea",
+    "contentType": "image/webp"
   }
 }
