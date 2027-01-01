@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -112,7 +112,9 @@
         "/assets/articles/rua-tay-duong-tay-hu-v1-480.webp",
         "/assets/articles/rua-tay-duong-tay-hu-v1-960.webp",
         "/assets/articles/thu-kem-duong-tester-thu-v1-480.webp",
-        "/assets/articles/thu-kem-duong-tester-thu-v1-960.webp"
+        "/assets/articles/thu-kem-duong-tester-thu-v1-960.webp",
+        "/assets/articles/da-kho-cang-sau-khi-boi-bao-bi-v2-480.webp",
+        "/assets/articles/da-kho-cang-sau-khi-boi-bao-bi-v2-960.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-3.jpg"
@@ -1761,6 +1763,66 @@
       "illustration": true,
       "visual_reviewed_at": "2026-12-31",
       "review_scope": "Original genuine RIEN’A sunscreen front and a separate closed unbranded lipstick illustrating separate labels, no lip use claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/da-kho-cang-sau-khi-boi-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2027-01-01",
+      "review_scope": "Authentic owner holding goggles and turning fresh shower on after swimming; no product depicted.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/da-kho-cang-sau-khi-boi-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2027-01-01",
+      "review_scope": "Authentic owner holding goggles and turning fresh shower on after swimming; no product depicted.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/da-kho-cang-sau-khi-boi-bao-bi-v2-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2027-01-01",
+      "review_scope": "Authenticated closed BNTK 30gr jar and carton, at neutral reading desk with books and glasses, illustrating front-of-pack recognition and its limits; no formula, suitability or post-swim use inferred.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/da-kho-cang-sau-khi-boi-bao-bi-v2-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-3.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "fanpage-silver-lid-cream-bntk-30gr"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2027-01-01",
+      "review_scope": "Authenticated closed BNTK 30gr jar and carton, at neutral reading desk with books and glasses, illustrating front-of-pack recognition and its limits; no formula, suitability or post-swim use inferred.",
       "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]

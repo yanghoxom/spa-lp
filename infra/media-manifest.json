@@ -1218,5 +1218,25 @@
     "size": 34846,
     "sha256": "79ca29389a032edf3b92db4c84560afa40d51432194561144b817ca21d3e8bea",
     "contentType": "image/webp"
+  },
+  "/assets/articles/da-kho-cang-sau-khi-boi-bia-v1-480.webp": {
+    "size": 23466,
+    "sha256": "7b1a90cad33517ac139211965fae8b60b251401b48d0f699b87bfc856c2db6b6",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/da-kho-cang-sau-khi-boi-bia-v1-960.webp": {
+    "size": 71200,
+    "sha256": "861aff6f165c44a6c622304c7f5fff2ba30b242929734819e3d6c3170256314b",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/da-kho-cang-sau-khi-boi-bao-bi-v2-480.webp": {
+    "size": 12646,
+    "sha256": "d8ba26064d446e292455292b9ebf6dde599738b4a56e4fe6bd904584f8351704",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/da-kho-cang-sau-khi-boi-bao-bi-v2-960.webp": {
+    "size": 39780,
+    "sha256": "54a2f96519dacaa5dae2319c51410fb58d071de6f09904d1e899df15e2848ac2",
+    "contentType": "image/webp"
   }
 }
