@@ -1238,5 +1238,25 @@
     "size": 39780,
     "sha256": "54a2f96519dacaa5dae2319c51410fb58d071de6f09904d1e899df15e2848ac2",
     "contentType": "image/webp"
+  },
+  "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-bia-v1-480.webp": {
+    "size": 24192,
+    "sha256": "336c836c557396d6cb8c0287ade8d05919187eff4713381ae9608146b9f64363",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-bia-v1-960.webp": {
+    "size": 73946,
+    "sha256": "5a347232007642ad8cfa55f9f1b9e637a322ac6c2e6342fd89442c4e50ff2d4e",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-doc-nhan-v1-480.webp": {
+    "size": 14460,
+    "sha256": "fd612fe68f529ec140e86a590e970103f8a48512205284bb93004369d81cc20b",
+    "contentType": "image/webp"
+  },
+  "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-doc-nhan-v1-960.webp": {
+    "size": 46874,
+    "sha256": "0b77abb75958aed914425ec76f02145c41b44684d670a2965d8f85a8d878aac4",
+    "contentType": "image/webp"
   }
 }

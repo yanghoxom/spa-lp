@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "products": [
     {
       "product_id": "riena-stc-uv-sun-ampoule",
@@ -63,7 +63,9 @@
         "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-480.webp",
         "/assets/articles/troi-ram-chi-so-uv-chuan-bi-v1-960.webp",
         "/assets/articles/son-co-mau-va-spf-nhan-v1-480.webp",
-        "/assets/articles/son-co-mau-va-spf-nhan-v1-960.webp"
+        "/assets/articles/son-co-mau-va-spf-nhan-v1-960.webp",
+        "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-doc-nhan-v1-480.webp",
+        "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-doc-nhan-v1-960.webp"
       ],
       "cdn_urls": [
         "https://cdn.phunghakorea.com/assets/fanpage-service-2.jpg"
@@ -1823,6 +1825,66 @@
       "illustration": true,
       "visual_reviewed_at": "2027-01-01",
       "review_scope": "Authenticated closed BNTK 30gr jar and carton, at neutral reading desk with books and glasses, illustrating front-of-pack recognition and its limits; no formula, suitability or post-swim use inferred.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-bia-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2027-01-02",
+      "review_scope": "Authenticated owner buckled in parked car passenger seat next to the closed side window; bare forearm in side light, no product or UV effect.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-bia-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "portrait"
+      ],
+      "depicted_product_ids": [],
+      "illustration": true,
+      "visual_reviewed_at": "2027-01-02",
+      "review_scope": "Authenticated owner buckled in parked car passenger seat next to the closed side window; bare forearm in side light, no product or UV effect.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-doc-nhan-v1-480.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2027-01-02",
+      "review_scope": "Authenticated white RIEN’A STC UV SUN AMPOULE with closed silver pump on a neutral indoor reading desk; front-of-pack recognition only. No UVA, SPF or product-use claim.",
+      "generation_reference_status": "Authentic original reference supplied to ImageGen."
+    },
+    {
+      "key": "/assets/articles/ngoi-o-to-dong-kinh-co-can-boi-kem-chong-nang-doc-nhan-v1-960.webp",
+      "reference_keys": [
+        "/assets/fanpage-service-2.jpg"
+      ],
+      "reference_roles": [
+        "product"
+      ],
+      "depicted_product_ids": [
+        "riena-stc-uv-sun-ampoule"
+      ],
+      "illustration": true,
+      "visual_reviewed_at": "2027-01-02",
+      "review_scope": "Authenticated white RIEN’A STC UV SUN AMPOULE with closed silver pump on a neutral indoor reading desk; front-of-pack recognition only. No UVA, SPF or product-use claim.",
       "generation_reference_status": "Authentic original reference supplied to ImageGen."
     }
   ]
